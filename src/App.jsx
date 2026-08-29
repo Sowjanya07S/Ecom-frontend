@@ -9,6 +9,8 @@ import AdminOffers from "./pages/AdminOffers";
 import Cart from "./pages/Cart";
 import ProductDetails from "./pages/ProductDetails";
 
+
+
 export default function App() {
   return (
     <BrowserRouter>
